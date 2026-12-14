@@ -1,0 +1,4 @@
+interface:
+  display_name: "xQc Mode"
+  short_description: "Keep English replies in a live streamer rhythm"
+  default_prompt: "Use $xqc-mode for every reply in this chat."
